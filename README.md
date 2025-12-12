@@ -2,7 +2,7 @@
 
  **I am open to**:
 
-- any collaboration Full stack, frontend, Manual/Automatation Testing, Product Manager Roles
+- any collaboration Full stack, frontend, QA Manual/Automatation Testing Roles
 - machine learning projects(development or research), 
 
 
