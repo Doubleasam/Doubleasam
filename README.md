@@ -1,4 +1,4 @@
-# QA Automation Engineer 🛠️
+# QA Engineer 🛠️
 
 <p align="left">
   <a href="https://git.io/typing-svg">
