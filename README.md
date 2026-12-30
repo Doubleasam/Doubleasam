@@ -8,7 +8,7 @@
 
 I build, test, ship, and grow digital products. With 10+ years across engineering, QA, and product management, I take products from idea to App Store release and make sure they work and find users.
 
-📍 Lagos, Nigeria (Remote) · 🌐 [doubleasam.org](https://doubleasam.org) · 💼 [LinkedIn](https://linkedin.com/in/doubleasam) · 📩 
+📍 Lagos, Nigeria (Remote) · 🌐  · 💼 [LinkedIn](https://linkedin.com/in/doubleasam) · 📩 
 
 ---
 
@@ -54,7 +54,7 @@ I build, test, ship, and grow digital products. With 10+ years across engineerin
 
 **Product:** Agile · Scrum · Kanban · Roadmapping · Jira · Trello · Asana · Figma
 
-**Growth:** HTML/CSS Email · Zapier · Make · Webhooks · Google Analytics
+**Growth:** Klaviyo, Email lifecycle campaigns, marketing automation, and analytics
 
 ---
 
