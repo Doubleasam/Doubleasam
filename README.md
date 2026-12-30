@@ -67,4 +67,4 @@ I build, test, ship, and grow digital products. With 10+ years across engineerin
 ### 📫 Let's work together
 
 I'm open to **full-stack, QA, and product roles**, plus contract and freelance work.
-Reach me on [LinkedIn](https://linkedin.com/in/doubleasam) or [doubleasam.org](https://doubleasam.org).
+Reach me on [LinkedIn](https://linkedin.com/in/doubleasam).
