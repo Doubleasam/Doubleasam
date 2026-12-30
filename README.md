@@ -8,7 +8,7 @@
 
 I build, test, ship, and grow digital products. With 10+ years across engineering, QA, and product management, I take products from idea to App Store release and make sure they work and find users.
 
-📍 Lagos, Nigeria (Remote) · 🌐 [doubleasam.org](https://doubleasam.org) · 💼 [LinkedIn](https://linkedin.com/in/doubleasam) · 📩 doubleasam92@gmail.com
+📍 Lagos, Nigeria (Remote) · 🌐 [doubleasam.org](https://doubleasam.org) · 💼 [LinkedIn](https://linkedin.com/in/doubleasam) · 📩 
 
 ---
 
@@ -19,7 +19,7 @@ I build, test, ship, and grow digital products. With 10+ years across engineerin
 | 💻 **Full-Stack Engineering** | Web and mobile apps, APIs, databases, and integrations |
 | 🛠️ **QA Engineering** | Manual and automated testing, API testing, test strategy |
 | 📋 **Product Management** | Roadmaps, Agile delivery, and app launches for US and Dutch startups |
-| 📈 **Growth** | Email lifecycle campaigns, marketing automation, and analytics |
+| 📈 **Growth** | Klaviyo, Email lifecycle campaigns, marketing automation, and analytics |
 
 ---
 
@@ -27,7 +27,7 @@ I build, test, ship, and grow digital products. With 10+ years across engineerin
 
 - 🧪 Designed 250+ test cases across 5 client apps and logged 150+ bugs with a 90% fix rate
 - ⚙️ Automated repetitive smoke and regression checks with Cypress
-- 🏢 Tested enterprise systems for TOTAL and the Lagos State Land Administration Portal (1,000+ users), cutting post-release defects by 30%
+- 🏢 Tested enterprise systems for TOTAL and the Lagos State Land Administration Portal (25,000+ users), cutting post-release defects by 30%
 - 📱 Launched the Explord travel app on Google Play and the App Store, ahead of schedule and under budget
 - 🚀 Shipped the AnyEvents app to iOS and took Lancio Carriera to TestFlight
 
